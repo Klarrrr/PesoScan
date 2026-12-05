@@ -21,7 +21,7 @@ class _OfflineBannerState extends State<OfflineBanner> {
       widget.service ?? ConnectivityService.instance;
   late bool _online = _service.isOnline;
   StreamSubscription<bool>? _subscription;
- // The banner is only shown when the phone is offline, so we don't need to
+ // The banner is only shown when the phone is offline, so we don't need tox
   @override
   void initState() {
     super.initState();
